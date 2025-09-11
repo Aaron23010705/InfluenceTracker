@@ -1,7 +1,7 @@
 //Importar el archivo app.js
 import app from "./app.js";
 import "./database.js";
-import { config } from "./src/config.js";
+import { config } from "../backend/src/config.js";
 //Creo una función que se encarga de 
 //Ejecutar el servidor
 
