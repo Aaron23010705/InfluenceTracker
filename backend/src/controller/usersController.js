@@ -303,7 +303,8 @@ redSocialController.getAvailableUsers = async (req, res) => {
         const { excludeId } = req.query;
 
         let query = {};
-        if (excludeId) {
+        // Solo excluir si excludeId es válido y no es "undefined" o "null"
+        if (excludeId && excludeId !== 'undefined' && excludeId !== 'null' && excludeId.trim() !== '') {
             query._id = { $ne: excludeId };
         }
 

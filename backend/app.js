@@ -8,7 +8,7 @@ app.use (express.json());
 
 app.use(
   cors({
-    origin: "http://localhost:5173", // Dominio del cliente
+    origin: ["http://localhost:5173", "http://localhost:3000"], // Dominios permitidos
     credentials: true, // Permitir envío de cookies y credenciales
   })
 );
